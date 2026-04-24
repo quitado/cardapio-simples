@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popeye Lanches e Porções</title>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; color: #333; }
+
+    header {
+      background: #ff7a00; color: white; padding: 20px; text-align: center;
+      position: sticky; top: 0; z-index: 10; display: flex; flex-direction: column; align-items: center; gap: 10px;
+    }
+
+    .logo { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 3px solid white; }
+
+    h1 { margin: 0; }
+
+    .menu-categorias { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .menu-categorias a {
+      background: white; color: #ff7a00; padding: 8px 14px; border-radius: 20px; text-decoration: none; font-weight: bold;
+    }
+
+    .container { max-width: 1100px; margin: auto; padding: 20px; }
+
+    .category { margin-top: 50px; }
+    .category h2 { color: #ff7a00; }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+
+    .card {
+      background: white; border-radius: 15px; box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+      overflow: hidden; transition: 0.2s;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+
+    .card img { width: 100%; height: 150px; object-fit: cover; }
+
+    .card-content { padding: 15px; }
+    .price { color: #ff7a00; font-weight: bold; margin-top: 10px; }
+
+    .options { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+    .option {
+      display: flex; justify-content: space-between; background: #fff3e6; padding: 8px; border-radius: 8px; cursor: pointer;
+    }
+
+    .option.active { background: #ff7a00; color: white; }
+
+    .variations { margin-top: 10px; font-size: 14px; }
+    .variation { display: flex; justify-content: space-between; margin-bottom: 5px; }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.jpeg" class="logo">
+  <h1>Popeye Lanches e Porções</h1>
+  <div class="menu-categorias">
+    <a href="#lanches">Lanches</a>
+    <a href="#drinks">Drinks</a>
+    <a href="#bebidas">Bebidas</a>
+  </div>
+</header>
+
+<div class="container">
+
+<!-- LANCHES -->
+<div class="category" id="lanches">
+  <h2>Lanches e Porções</h2>
+  <div class="cards">
+
+    <div class="card"><div class="card-content"><h3>X. Popeye</h3><p>2 hambúrgueres 150g, cheddar, cebola roxa em rodelas, tomate, alface fresca no pão brioche selado na manteiga</p><div class="price">R$ 40,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>X. Brutos</h3><p>2 hambúrgueres 150g, cheddar, calabresa, bacon, cebola roxa, molho especial, tomate e alface no pão brioche</p><div class="price">R$ 40,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>X. Dudu_bacon duplo</h3><p>2 hambúrgueres 150g, mussarela derretida, bacon crocante e molho especial no pão brioche</p><div class="price">R$ 35,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>X. Gugu_bacon</h3><p>Hambúrguer 150g, mussarela, bacon, molho especial, tomate e alface no pão brioche</p><div class="price">R$ 28,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>X. Olivia_calabresa</h3><p>Hambúrguer 150g, mussarela, calabresa crocante, molho especial, tomate e alface</p><div class="price">R$ 28,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>X. Doritos</h3><p>Hambúrguer 150g, mussarela, Doritos, molho especial, tomate e alface</p><div class="price">R$ 28,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>X. Burger</h3><p>Hambúrguer 150g, mussarela, molho especial, ketchup e maionese no pão brioche</p><div class="price">R$ 18,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>X. salada</h3><p>hambúrguer suculento 150g, mussarela derretida, molho especial, rodelas de tomate, alface fresca no pão brioche selado na manteiga </p><div class="price">R$ 28,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>X. Burger_ duplo</h3><p>  2 hambúrgueres suculentos 150g, mussarela derretida, molho especial, ketchup, maionese no pão brioche selado na manteiga </p><div class="price">R$ 30,00</div></div></div>
+
+    <div class="card">
+      <div class="card-content">
+        <h3>Batata Frita</h3>
+        <div class="variations">
+          <div class="variation"><span>Pequena</span><span>R$ 10,00</span></div>
+          <div class="variation"><span>Média</span><span>R$ 15,00</span></div>
+          <div class="variation"><span>Grande</span><span>R$ 20,00</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-content">
+        <h3>Pastéis</h3>
+        <p>Carne, Frango, Calabresa (com queijo ou catupiry)</p>
+        <div class="price">R$ 13,00</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- DRINKS -->
+<div class="category" id="drinks">
+  <h2>Drinks</h2>
+  <div class="cards">
+
+    <div class="card"><div class="card-content"><h3>Fusca Azul</h3><p>Blueberry, leite condensado, gelo e Fanta Uva</p><div class="price">R$ 14,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>Chevette</h3><p>Corote de limão, gelo de coco e suco de baunilha</p><div class="price">R$ 12,00</div></div></div>
+
+    <div class="card">
+      <div class="card-content">
+        <h3>Copão de Gin</h3>
+        <p>Gin + gelo saborizado + energético Baly</p>
+        <div class="options">
+          <div class="option"><span>Melancia</span><span>R$ 12,00</span></div>
+          <div class="option"><span>Maçã Verde</span><span>R$ 12,00</span></div>
+          <div class="option"><span>Tropical</span><span>R$ 12,00</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card"><div class="card-content"><h3>Morango do Amor</h3><p>Morango, leite condensado e energético Baly de melancia</p><div class="price">R$ 15,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>Morena Bonita</h3><p>Polpa de maracujá, leite condensado, gelo e vodka</p><div class="price">R$ 18,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>Frozen</h3><p>Suco de limão, leite condensado, Skol Beats e gelo</p><div class="price">R$ 18,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>Maracu Beats</h3><p>Maracujá, leite condensado, Skol Beats e gelo</p><div class="price">R$ 20,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>Chicletinho</h3><p>Tutti-frutti, leite condensado, gelo e Fanta laranja</p><div class="price">R$ 14,00</div></div></div>
+
+    <div class="card"><div class="card-content"><h3>Copão Mel</h3><p>Leite condensado, morango ou maracujá, vodka e Yakult</p><div class="price">R$ 20,00</div></div></div>
+
+  </div>
+</div>
+
+<!-- BEBIDAS -->
+<div class="category" id="bebidas">
+  <h2>Bebidas</h2>
+  <div class="cards">
+
+    <div class="card"><div class="card-content"><h3>Refrigerante</h3><p>R$ 8,00</p></div></div>
+    <div class="card"><div class="card-content"><h3>Cerveja 269ml</h3><p>R$ 8,00</p></div></div>
+    <div class="card"><div class="card-content"><h3>Skol Beats</h3><p>R$ 9,00</p></div></div>
+    <div class="card"><div class="card-content"><h3>Ice Lata</h3><p>R$ 9,00</p></div></div>
+    <div class="card"><div class="card-content"><h3>Xeque Mate</h3><p>R$ 15,00</p></div></div>
+    <div class="card"><div class="card-content"><h3>Cerveja Original</h3><p>R$ 5,00</p></div></div>
+
+  </div>
+</div> 
+<!-- CONTATO / INFO -->
+  <div class="category">
+    <h2>Informações</h2>
+    <div class="cards">
+
+      <div class="card">
+        <div class="card-content">
+          <h3>⏰ Horário de Atendimento</h3>
+          <p> Sábado das 18h as 23h domingo </p>
+          <p>e feriado 14h as 21h</p>
+          <p><strong>18:00 às 23:30</strong></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <h3>📱 Redes Sociais</h3>
+          <p>Instagram: @popeyelanchesoz</p>
+          <p>WhatsApp: (00) 00000-0000</p>
+          
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+      
+
+</div>
+
+<script>
+  document.querySelectorAll('.option').forEach(opt => {
+    opt.addEventListener('click', () => {
+      opt.parentElement.querySelectorAll('.option').forEach(o => o.classList.remove('active'));
+      opt.classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
